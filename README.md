@@ -17,3 +17,4 @@ A transparent gate / downward expander (VST3). Part of the Neuro Audio plugin fa
 
 - Windows 64-bit, VST3 only. Version 0.1.0 is an early release.
 - The source code is not published.
+- Native AAX for Pro Tools is planned.
