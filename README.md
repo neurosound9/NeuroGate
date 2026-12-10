@@ -13,11 +13,6 @@ A transparent gate / downward expander (VST3). Part of the Neuro Audio plugin fa
 - Live level graph with the threshold line (drag it) and a gain-reduction display.
 - Resizable window. There is also a small hidden surprise.
 
-## Download
-
-Get the latest build from the [Releases](../../releases) page: `NeuroGate-VST3-win64-v0.1.0.zip`.
-Unzip it and copy `NeuroGate.vst3` to `C:\Program Files\Common Files\VST3\` (administrator rights needed), then rescan plugins in your DAW.
-
 ## Status
 
 - Windows 64-bit, VST3 only. Version 0.1.0 is an early release.
